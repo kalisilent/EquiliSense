@@ -1,0 +1,37 @@
+# created by virtualenv automatically
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv
+*.cfg
+
+# Virtual environment folders
+venv/
+ENV/
+env/
+
+# CSV / data files (don’t upload debug/output data)
+*.csv
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
+
+# Arduino build files
+*.hex
+*.elf
+*.eep
+*.bin
+
+# Images (if you don’t want to track generated ones)
+*.png
